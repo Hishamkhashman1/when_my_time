@@ -26,7 +26,7 @@ def get_text():
 entry_box = tk.Entry(root, width=30)
 entry_box.pack(pady=10)
 
-btn = tk.Button(root, text="Get Input", command=get_text)
+btn = tk.Button(root, text="Ok", command=get_text)
 btn.pack(pady=5)
 
 root.mainloop()
