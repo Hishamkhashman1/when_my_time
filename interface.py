@@ -9,9 +9,9 @@ frm = ttk.Frame(root, padding=10)
 
 frm.grid()
 
-#ttk.Label(frm, text="Hola, こんにちは").grid(column=0, row=0)
+ttk.Label(frm, text="Hola, こんにちは").grid(column=0, row=0)
 
-#ttk.Label(frm, text="just testing another line").grid(column=0,row=1)
+ttk.Label(frm, text="just testing another line").grid(column=0,row=1)
 
 def update_display():
     convert_value = convert_t()
@@ -22,10 +22,10 @@ def update_display():
 
 display_value = tk.StringVar()
 
-ttk.Label(frm, textvariable=display_value).grid(column=0,row=0)
+ttk.Label(frm, textvariable=display_value).grid(column=0,row=3)
 
 root.after(100, update_display)
-ttk.Button(frm, text="Exit", command=root.destroy).grid(column=2, row=3)
+ttk.Button(frm, text="exit", command=root.destroy).grid(column=2, row=4)
 
 
 
