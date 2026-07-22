@@ -1,6 +1,6 @@
 from tkinter import Tk, ttk
 import tkinter as tk
-from app import *
+from app import convert_t
 
 root = tk.Tk()
 root.title("main app")
