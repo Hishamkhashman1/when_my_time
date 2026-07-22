@@ -2,12 +2,16 @@ from zoneinfo import ZoneInfo
 from datetime import datetime
 
 
+t_local = ZoneInfo("localtime")
+local_now = datetime.now(t_local)
+
 def convert_t(user_input):
 
-    t_amn = datetime.now(ZoneInfo("Asia/Amman"))
+    # t_local = ZoneInfo("localtime")
+    # local_now = datetime.now(t_local)
     #print (t_amn)
 
-    t_mex = t_amn.astimezone(ZoneInfo(user_input))
+    t_mex = local_now.astimezone(ZoneInfo(user_input))
 
     #print (t_mex)
 

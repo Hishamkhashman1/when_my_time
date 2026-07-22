@@ -1,6 +1,6 @@
 from tkinter import Tk, ttk
 import tkinter as tk
-from app import convert_t   
+from app import *
 
 root = tk.Tk()
 root.title("main app")
@@ -11,7 +11,9 @@ frm.grid()
 
 ttk.Label(frm, text="Hola, こんにちは").grid(column=0, row=0)
 
-ttk.Label(frm, text="just testing another line").grid(column=0,row=1)
+ttk.Label(frm, text=str(local_now)).grid(column=3,row=0)
+
+ttk.Label(frm, text="Type a time zone in box below").grid(column=0,row=1)
 
 
 
