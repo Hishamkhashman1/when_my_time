@@ -11,7 +11,8 @@ frm.grid()
 
 ttk.Label(frm, text="Hola, こんにちは").grid(column=0, row=0)
 
-ttk.Label(frm, text=str(local_now)).grid(column=3,row=0)
+ttk.Label(frm, text="current time zone").grid(column=3,row=0)
+ttk.Label(frm, text=str(local_now)).grid(column=3,row=1)
 
 ttk.Label(frm, text="Type a time zone in box below").grid(column=0,row=1)
 
